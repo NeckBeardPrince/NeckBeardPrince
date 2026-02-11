@@ -1,6 +1,4 @@
-# Hi, I'm Adam 👋
-
-**Brentwood, TN | MRI NASA | [iamadam.dev](https://iamadam.dev)**
+# Howdy, I'm Adam 👋
 
 ---
 
